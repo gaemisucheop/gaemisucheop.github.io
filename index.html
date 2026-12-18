@@ -1,16 +1,31 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>이동 중…</title>
-  <script>
-    // 인증 메일 링크가 사이트 루트(예: http://127.0.0.1:8000/)로 돌아와도 앱 화면이 열리도록
-    // 주소 뒤의 ?쿼리와 #해시(인증 결과·오류 정보)를 그대로 붙여 앱 페이지로 넘긴다.
-    location.replace("./index_v3_mobile.html" + location.search + location.hash);
-  </script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>개미수첩</title>
+<!-- 공개 사이트 첫 화면(gaemisucheop.github.io). 올리는 법은 PUBLIC_SITE.md. 약관·처리방침 원문은 앱과 같은 legal.html -->
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0e0f11; color: #ececee; font: 16px/1.65 system-ui, -apple-system, "Noto Sans KR", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 1.6rem; margin: 0 0 6px; }
+  p { color: #d0d1d4; }
+  ul { padding-left: 1.2em; }
+  a { color: #3ecfa0; }
+  .muted { color: #8d9097; font-size: 0.9em; }
+</style>
 </head>
-<body style="background:#080d19;color:#f1f5f9;font-family:sans-serif;padding:24px;">
-  <a href="./index_v3_mobile.html" style="color:#4cc2ff;">앱 열기</a>
+<body>
+<main>
+  <h1>개미수첩</h1>
+  <p>주식 포트폴리오·매매일지·시뮬레이터 앱</p>
+  <ul>
+    <li><a href="legal.html#terms">이용약관</a></li>
+    <li><a href="legal.html#privacy">개인정보 처리방침</a></li>
+    <li>회원 탈퇴 요청: 앱의 계정 화면 → 회원 탈퇴, 또는 가입한 이메일로 <a href="mailto:gaemisucheop@gmail.com">gaemisucheop@gmail.com</a>에 "회원 탈퇴 요청"</li>
+  </ul>
+  <p class="muted">문의: <a href="mailto:gaemisucheop@gmail.com">gaemisucheop@gmail.com</a></p>
+</main>
 </body>
 </html>
