@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>이동 중…</title>
+  <script>
+    // 인증 메일 링크가 사이트 루트(예: http://127.0.0.1:8000/)로 돌아와도 앱 화면이 열리도록
+    // 주소 뒤의 ?쿼리와 #해시(인증 결과·오류 정보)를 그대로 붙여 앱 페이지로 넘긴다.
+    location.replace("./index_v3_mobile.html" + location.search + location.hash);
+  </script>
+</head>
+<body style="background:#080d19;color:#f1f5f9;font-family:sans-serif;padding:24px;">
+  <a href="./index_v3_mobile.html" style="color:#4cc2ff;">앱 열기</a>
+</body>
+</html>
